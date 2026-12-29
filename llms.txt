@@ -7,7 +7,7 @@ sitemap: false
 
 > {{ site.description }}
 
-{{ site.author.name }} is a cloud and ML platform consultant at London House Group, working on ML/AI platforms, DataOps, data lakes, and cloud infrastructure on AWS and Snowflake.
+{{ site.author.name }} is a principal consultant for data and AI platforms at London House Group, focused on single source of truth (SSOT) architecture, operational data stores (ODS), analytical (OLAP) platforms, machine learning model automation, and data and platform engineering for AI solutions, typically on AWS and Snowflake.
 
 ## Articles
 {% assign items = site.articles | sort: 'date' | reverse %}{% for item in items %}
