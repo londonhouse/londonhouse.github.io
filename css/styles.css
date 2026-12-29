@@ -118,6 +118,12 @@ button:focus-visible {
     margin-bottom: var(--spacing-sm);
 }
 
+.tagline {
+    font-size: 1.05rem;
+    color: var(--text-secondary);
+    margin-bottom: var(--spacing-sm);
+}
+
 .org-affiliation {
     font-family: var(--font-mono);
     font-size: 0.85rem;
@@ -183,6 +189,10 @@ button:focus-visible {
     color: var(--text-secondary);
     border-left: 4px solid var(--accent-primary);
     background: var(--secondary-bg);
+}
+
+.profile-summary .section-content p + p {
+    margin-top: var(--spacing-sm);
 }
 
 /* Expertise Grid */
@@ -286,6 +296,8 @@ button:focus-visible {
 }
 
 .project-links li {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
     padding: 0.35rem 0;
     position: relative;
 }
@@ -728,7 +740,8 @@ button:focus-visible {
 }
 
 /* Operating Capabilities intro */
-.expertise-intro {
+.expertise-intro,
+.projects-intro {
     color: var(--text-secondary);
     font-size: 1rem;
     margin-bottom: var(--spacing-lg);
